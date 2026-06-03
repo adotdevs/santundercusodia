@@ -1,0 +1,26 @@
+/* NProgress customization */
+#nprogress .bar {
+  background: #29d;   /* color of the top bar */
+  height: 2px;
+}
+#nprogress .peg {
+  box-shadow: 0 0 10px #29d, 0 0 5px #29d;
+}
+
+body {
+  -webkit-text-size-adjust: 100%;
+}
+
+/*
+  iOS Safari auto-zooms when an input has font-size < 16px and does not
+  always zoom back out after blur. Force 16px on touch devices site-wide.
+*/
+@media screen and (max-width: 1024px) {
+  input:not([type='checkbox']):not([type='radio']):not([type='range']):not([type='hidden']):not([type='button']):not([type='submit']):not([type='reset']),
+  textarea,
+  select,
+  .form-control,
+  .form-select {
+    font-size: 16px !important;
+  }
+}

@@ -1,0 +1,273 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.custodiaLogin {
+  font-family: 'Inter', sans-serif;
+  background: #ffffff;
+  color: #111827;
+  line-height: 1.6;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.custodiaLogin *,
+.custodiaLogin *::before,
+.custodiaLogin *::after {
+  box-sizing: border-box;
+}
+
+.custodiaLogin a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.custodiaLogin h1,
+.custodiaLogin h2,
+.custodiaLogin h3,
+.custodiaLogin h4,
+.custodiaLogin h5,
+.custodiaLogin h6 {
+  color: inherit;
+  margin-top: 0;
+}
+
+.custodiaLogin p {
+  margin-top: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.authTop {
+  padding: 24px 5%;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.logoBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.logoImage {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  color: #d50000;
+}
+
+.hero {
+  background: linear-gradient(135deg, #fafafa 0%, #f3f4f6 100%);
+  padding: 80px 0 100px;
+  min-height: calc(100vh - 140px);
+  display: flex;
+  align-items: center;
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 52px;
+  line-height: 1.08;
+  margin-bottom: 24px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.heroText {
+  font-size: 20px;
+  color: #4b5563;
+  margin-bottom: 32px;
+  max-width: 560px;
+}
+
+.heroLinks {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btnSecondary {
+  background: white;
+  border: 1px solid #d1d5db;
+  color: #111827;
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.heroCard {
+  background: white;
+  border-radius: 24px;
+  padding: 36px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+.loginForm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.loginFormHeader h2 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.loginFormHeader p {
+  font-size: 15px;
+  color: #6b7280;
+  margin-bottom: 0;
+}
+
+.signupPrompt {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.signupLink {
+  color: #d50000 !important;
+  font-weight: 600;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.formGroup label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.passwordWrap {
+  position: relative;
+}
+
+.formGroup input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 16px;
+  font-family: inherit;
+  color: #111827;
+  background: #fafafa;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.passwordWrap input {
+  padding-right: 48px;
+}
+
+.formGroup input::placeholder {
+  color: #9ca3af;
+}
+
+.formGroup input:focus {
+  outline: none;
+  border-color: #d50000;
+  box-shadow: 0 0 0 3px rgba(213, 0, 0, 0.1);
+  background: #ffffff;
+}
+
+.togglePassword {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.togglePassword:hover {
+  color: #111827;
+}
+
+.errorText {
+  color: #d50000;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.submitBtn {
+  width: 100%;
+  background: #d50000;
+  color: #ffffff;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s ease, opacity 0.2s ease;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background: #b80000;
+}
+
+.submitBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+@media (max-width: 1024px) {
+  .heroGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 48px 0 64px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .heroCard {
+    padding: 28px 24px;
+  }
+
+  .logoImage {
+    height: 30px;
+  }
+}
